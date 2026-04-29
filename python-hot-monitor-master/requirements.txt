@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
+requests
+beautifulsoup4
+apscheduler
+jinja2
+python-multipart
+streamlit
+python-socketio
+pytest
